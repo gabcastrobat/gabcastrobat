@@ -1,91 +1,90 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6AC1,50:FFD23F,100:6AD1FF&height=220&section=header&text=Hola,%20soy%20Gabriel%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Estudiante%20de%20Ingenier%C3%ADa%20de%20Sistemas%20%7C%20Cazador%20de%20bugs%20part-time&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6AC1,50:FFD23F,100:6AD1FF&height=200&section=header&text=Hola,%20soy%20Gabriel%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Estudiante%20de%20Ingenier%C3%ADa%20de%20Sistemas%20%7C%20Cazador%20de%20bugs%20part-time&descAlignY=55&descSize=18&animation=fadeIn" width="100%" alt="Hola, soy Gabriel. Estudiante de Ingeniería de Sistemas y cazador de bugs part-time" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Comic+Neue&weight=700&size=22&pause=1000&color=FF6AC1&center=true&vCenter=true&width=550&lines=System.out.println(%22Buscando+pr%C3%A1cticas%22);;Aprendiendo+POO+desde+el+n%C3%BAcleo+%F0%9F%A7%AA;Java+%7C+Android+%7C+Web+%7C+Python" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFD23F,50:FF6AC1,100:6AD1FF&height=4" width="100%"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF6AC1&center=true&vCenter=true&width=600&lines=System.out.println(%22Buscando+pr%C3%A1cticas%22)%3B;Apps+web+y+Android+para+problemas+reales;Java+%7C+React+%7C+TypeScript+%7C+Kotlin" alt="Buscando prácticas. Apps web y Android para problemas reales" />
 </p>
 
 ### 🎯 Sobre mí
 
-🔭 Estudiando Ingeniería de Sistemas en Colombia.
-🟢 **Disponible para prácticas / primer empleo** — si buscas a alguien que aprende rápido y no le teme a un stack trace, hablemos.
-🎮 Cuando no programo, seguro ando entre anime, musica o pensando el próximo proyecto raro que nadie me pidió.
+Soy Gabriel Castro, estudiante de 4.º semestre de Ingeniería de Sistemas en la Universidad Mariana (Pasto, Colombia). Hago apps para problemas que tengo cerca: el profe que lleva las notas a mano, la perfumería que vende a cuotas, o yo mismo, que no quería pagar por una app de apuntes.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6AD1FF,50:FF6AC1,100:FFD23F&height=4" width="100%"/>
-</p>
-
-### 🧰 Mi stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jakarta_EE-FF6AC1?style=plastic&logo=eclipseide&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=FFD23F" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=plastic&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=plastic&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=plastic&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=plastic&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=plastic&logo=apachemaven&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6AC1,50:6AD1FF,100:FFD23F&height=4" width="100%"/>
-</p>
+- 🟢 **Busco prácticas o mi primer empleo** en desarrollo web o móvil.
+- 🌱 Ahora mismo: reforzando JavaScript a mano, sin frameworks.
+- 🤖 Uso IA (Claude Code) como copiloto en varios de estos proyectos.
+- 🎮 Fuera del código: anime, música y el próximo proyecto raro que nadie me pidió.
 
 ### 🚀 Proyectos destacados
 
-| Proyecto | De qué se trata |
+| Proyecto | Qué resuelve | Stack |
+|---|---|---|
+| 🔍 **[Detective de Fuentes](https://github.com/gabcastrobat/detective-de-fuentes)** | Juego para practicar Ciencias Sociales del Saber 11. Se adapta al nivel del estudiante, funciona sin internet y tiene panel docente. Proyecto del semillero ELITE. | React · TypeScript · PWA · Vitest |
+| 🔋 **[pilas.](https://github.com/gabcastrobat/Rep4.1)** · [ver demo](https://pilasofertas.vercel.app) | Busca ofertas en 38 tiendas que venden en Colombia y muestra el precio final en pesos, con el IVA desglosado. | Next.js · React · TypeScript |
+| 🍎 **[Tiza](https://github.com/gabcastrobat/RegistroDocente)** · [descargar APK](https://github.com/gabcastrobat/RegistroDocente/raw/main/apk/Tiza.apk) | Notas, horario y sanciones para docentes, en una app Android de unos 2 MB. | Kotlin · Jetpack Compose · PostgreSQL |
+| ✒️ **[GabNote](https://github.com/gabcastrobat/GabNote)** | Cuadernos a mano para tablet: capas, búsqueda en la letra manuscrita y audio sincronizado con los trazos. | Kotlin · Jetpack Compose · Room · ML Kit |
+| 📱 **[MyBestVersion](https://github.com/gabcastrobat/MyBestVersion)** | Hábitos, tareas, gastos y comida en una sola app, con niveles y vida como en un RPG. Funciona sin conexión y luego sincroniza. | React Native · Expo · PostgreSQL |
+| 🧴 **[Gestión de Perfumerías](https://github.com/IvanVallejo08888/Gestion_Perfumeria)** · en equipo | Inventario, ventas de contado y a crédito, abonos y reportes en Excel para varios locales. | Next.js · TypeScript · PostgreSQL · Drizzle |
+
+### 🖼️ Así se ven
+
+**Detective de Fuentes**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gabcastrobat/detective-de-fuentes/main/docs/simulacion/03-caso-grafica.jpg" width="23%" alt="Caso con una gráfica como fuente" />
+  <img src="https://raw.githubusercontent.com/gabcastrobat/detective-de-fuentes/main/docs/simulacion/05-explicacion.jpg" width="23%" alt="Explicación de la respuesta" />
+  <img src="https://raw.githubusercontent.com/gabcastrobat/detective-de-fuentes/main/docs/simulacion/08-cuartel-jefe.jpg" width="23%" alt="Pantalla principal con rango y progreso" />
+  <img src="https://raw.githubusercontent.com/gabcastrobat/detective-de-fuentes/main/docs/simulacion/12-panel-docente.jpg" width="23%" alt="Panel docente" />
+</p>
+
+**Tiza**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gabcastrobat/RegistroDocente/main/capturas.png" width="80%" alt="Pantallas de Tiza: inicio, cursos, notas y horario" />
+</p>
+
+<details>
+<summary><b>📚 De la universidad: donde aprendí las bases</b></summary>
+<br>
+
+| Proyecto | Qué practiqué |
 |---|---|
-| 🌸 **OtakuWorld** | Mi proyecto Java web más antiguo y querido (Jakarta EE / Servlets / JSP). El que crece conmigo mientras aprendo. |
-| ⏰ **App de Alarmas Android** | Alarma que no te deja ganarle fácil: hay que resolver un reto para apagarla. |
-| 📵 **Control de Tiempo / Desintoxicación Digital** | App para poner límite real al uso del celular, con bloqueos que no se saltan a la primera. |
-| 🐾 **Inventario Bioparque Pasto** | Proyecto académico en Java aplicando los 4 pilares de POO sobre un caso real. |
-| ⚽ **Gestión Mundial de Fútbol** | App de consola en Java: lectura/escritura de archivos, colecciones y POO aplicada a un mundial. |
-| 🎓 **GestionarAlumnos** | Gestión académica con Maven, estructurada por paquetes, con su diagrama UML detrás. |
+| 🌸 **[OtakuWorld](https://github.com/gabcastrobat/OtakuworldWeb)** | Mi primer proyecto web largo: Jakarta EE, Servlets, JSP, sesiones y DAO. |
+| 🐾 **[Bioparque Pasto](https://github.com/gabcastrobat/Bioparque)** | Los 4 pilares de POO en Java sobre un inventario de animales. |
+| ⚽ **[Mundial de Fútbol](https://github.com/gabcastrobat/Mundial-Ejercicio-de-Lectura-y-Escritura-de-Archivos-Java)** | Colecciones y lectura/escritura de archivos en Java. |
+| 🌀 **[Lavadora en centrifugado](https://github.com/gabcastrobat/Lavadora_centrifugado)** | Simulador en Python de una ecuación diferencial, con el método RK4 programado desde cero. |
+| 💿 **[Replay](https://github.com/Mlasso-proyects/Replay)** · en equipo | Tienda de vinilos en React que consume la API de Discogs. |
 
+</details>
 
+### 🧰 Mi stack
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFD23F,50:6AD1FF,100:FF6AC1&height=4" width="100%"/>
-</p>
+**Mis bases:** Java, Python, HTML, CSS y Git
 
-### 🖼️ Screenshots de proyectos
+<img src="https://skillicons.dev/icons?i=java,maven,py,html,css,git" alt="Java, Maven, Python, HTML, CSS, Git" />
 
- <img src="https://skillicons.dev/icons?i=html,css,js,java,py"/> 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6AD1FF,50:FFD23F,100:FF6AC1&height=4" width="100%"/>
-</p>
+**Lo que uso en mis proyectos y sigo aprendiendo**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,kotlin,androidstudio,postgres,vercel,figma" alt="JavaScript, TypeScript, React, Next.js, Kotlin, Android Studio, PostgreSQL, Vercel, Figma" />
 
 ### 📊 Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-black.vercel.app/api?username=gabcastrobat&show_icons=true&hide_border=true&bg_color=FFF6E9&title_color=FF6AC1&icon_color=6AD1FF&text_color=333333" />
-  <img height="165" src="https://github-readme-stats-sigma-black.vercel.app/api/top-langs/?username=gabcastrobat&layout=compact&hide_border=true&bg_color=FFF6E9&title_color=FF6AC1&text_color=333333" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gabcastrobat&hide_border=true&background=FFF6E9&ring=FF6AC1&fire=FFD23F&currStreakLabel=6AD1FF" />
-</p>
-
-
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6AC1,50:FFD23F,100:6AD1FF&height=4" width="100%"/>
+  <img height="165" src="https://github-readme-stats-sigma-black.vercel.app/api?username=gabcastrobat&show_icons=true&hide_border=true&hide_rank=true&locale=es&bg_color=00000000&title_color=FF6AC1&icon_color=6AD1FF&text_color=888888" alt="Estadísticas de GitHub" />
+  <img height="165" src="https://github-readme-stats-sigma-black.vercel.app/api/top-langs/?username=gabcastrobat&layout=compact&hide_border=true&locale=es&bg_color=00000000&title_color=FF6AC1&text_color=888888" alt="Lenguajes más usados" />
 </p>
 
 ### 📫 Hablemos
 
+¿Tienes una vacante de prácticas o un problema que necesita una app? Escríbeme.
+
+<!-- PENDIENTE: pon tus datos reales y borra esta línea y la línea de cierre del comentario para que se vean los botones.
 <p align="left">
-  <a href="https://linkedin.com/in/tu-usuario" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=plastic&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:tu-correo@ejemplo.com"><img src="https://img.shields.io/badge/Email-D14836?style=plastic&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:TU-CORREO"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+-->
 
-<p align="center"><i>"¡No es un bug, es una funcionalidad no documentada!</i></p>
+<p align="center"><i>"No es un bug, es una funcionalidad no documentada."</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6AD1FF,50:FFD23F,100:FF6AC1&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6AD1FF,50:FFD23F,100:FF6AC1&height=120&section=footer" width="100%" alt="" />
