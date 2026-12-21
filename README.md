@@ -1,27 +1,15 @@
 <p align="center">
-<img src="./assets/header.svg" width="100%" alt="Gabriel Castro, estudiante de Ingeniería de Sistemas. Desarrollo web y móvil" />
+<img src="./assets/perfil.svg" width="100%" alt="Gabriel Castro, @gabcastrobat. Estudiante de 4.º semestre de Ingeniería de Sistemas en la Universidad Mariana (Pasto, Colombia). Disponible para prácticas en desarrollo web y móvil." />
 </p>
+Hago apps para problemas que tengo cerca: el profe que lleva las notas a mano, la perfumería que vende a cuotas, o yo mismo, que no quería pagar por una app de apuntes. Busco prácticas o mi primer empleo.
+[ MIS APPS ]
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F7077&center=true&vCenter=true&width=600&lines=System.out.println("Buscando+prácticas")%3B;Apps+web+y+Android+para+problemas+reales;Java+|+React+|+TypeScript+|+Kotlin" alt="Buscando prácticas. Apps web y Android para problemas reales" />
+<a href="https://github.com/gabcastrobat/MyBestVersion"><img src="./assets/cards/mybestversion.svg" width="19%" alt="MyBestVersion" /></a>
+<a href="https://github.com/gabcastrobat/Rep4.1"><img src="./assets/cards/pilas.svg" width="19%" alt="pilas." /></a>
+<a href="https://github.com/gabcastrobat/Repo2/tree/main/futbol-app"><img src="./assets/cards/tribuna.svg" width="19%" alt="Tribuna" /></a>
+<img src="./assets/cards/intencion.svg" width="19%" alt="Intención (repo privado)" />
+<a href="https://github.com/gabcastrobat/GabNote"><img src="./assets/cards/gabnote.svg" width="19%" alt="GabNote" /></a>
 </p>
-Sobre mí
-Soy Gabriel Castro, estudiante de 4.º semestre de Ingeniería de Sistemas en la Universidad Mariana (Pasto, Colombia). Hago apps para problemas que tengo cerca: el profe que lleva las notas a mano, la perfumería que vende a cuotas, o yo mismo, que no quería pagar por una app de apuntes.
- Busco prácticas o mi primer empleo en desarrollo web o móvil.
- Ahora mismo: reforzando JavaScript a mano, sin frameworks.
- Uso IA (Claude Code) como copiloto en varios de estos proyectos.
- Fuera del código: anime, música y el próximo proyecto raro que nadie me pidió.
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-Mis apps
-<table align="center">
-<tr>
-<td align="center" width="20%"><a href="https://github.com/gabcastrobat/MyBestVersion"><img src="./assets/logos/mybestversion.png" width="96" alt="Logo de MyBestVersion" /></a><br><a href="https://github.com/gabcastrobat/MyBestVersion"><b>MyBestVersion</b></a></td>
-<td align="center" width="20%"><a href="https://github.com/gabcastrobat/Rep4.1"><img src="./assets/logos/pilas.png" width="96" alt="Logo de pilas." /></a><br><a href="https://github.com/gabcastrobat/Rep4.1"><b>pilas.</b></a></td>
-<td align="center" width="20%"><a href="https://github.com/gabcastrobat/Repo2/tree/main/futbol-app"><img src="./assets/logos/tribuna.png" width="96" alt="Logo de Tribuna" /></a><br><a href="https://github.com/gabcastrobat/Repo2/tree/main/futbol-app"><b>Tribuna</b></a></td>
-<td align="center" width="20%"><img src="./assets/logos/intencion.png" width="96" alt="Logo de Intención" /><br><b>Intención</b></td>
-<td align="center" width="20%"><a href="https://github.com/gabcastrobat/GabNote"><img src="./assets/logos/gabnote.png" width="96" alt="Logo de GabNote" /></a><br><a href="https://github.com/gabcastrobat/GabNote"><b>GabNote</b></a></td>
-</tr>
-</table>
-Qué resuelven
 Proyecto
 Qué resuelve
 Stack
@@ -65,8 +53,10 @@ Simulador en Python de una ecuación diferencial, con el método RK4 programado 
 Replay · en equipo
 Tienda de vinilos en React que consume la API de Discogs.
 </details>
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-Mi stack
-Mis bases
-Lo que uso en mis proyectos y sigo aprendiendo
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
+[ CÓDIGO ]
+<p align="center">
+<img src="./assets/stack.svg" width="100%" alt="Lenguajes que más uso en mis apps: JavaScript, Kotlin y TypeScript. Stack: Java, Python, HTML, CSS, React, Next.js, Android, PostgreSQL y Git" />
+</p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/gabcastrobat/gabcastrobat/output/snake.svg" width="100%" alt="Serpiente recorriendo mis contribuciones de GitHub" />
+</p>
